@@ -148,7 +148,7 @@ W=(#ProgressW# + 8)
 H=Round((14 * #Scale#))
 SolidColor=0,0,0,1
 DynamicVariables=1
-LeftMouseUpAction=[!CommandMeasure MeasurePosition "SetPosition $MouseX:%$"]
+LeftMouseUpAction=[!CommandMeasure MeasurePlayer "SetPosition $MouseX:%$"]
 
 ;===============================================
 ; Time labels
@@ -195,7 +195,7 @@ Shape=Ellipse (#ButtonSize# / 2),(#ButtonSize# / 2),(#ButtonSize# / 2) | Fill Co
 DynamicVariables=1
 MouseOverAction=[!SetOption MeterButtonPrevious Shape "Ellipse (#ButtonSize# / 2),(#ButtonSize# / 2),(#ButtonSize# / 2) | Fill Color #ButtonHoverColor# | StrokeWidth 0"][!UpdateMeter MeterButtonPrevious][!Redraw]
 MouseLeaveAction=[!SetOption MeterButtonPrevious Shape "Ellipse (#ButtonSize# / 2),(#ButtonSize# / 2),(#ButtonSize# / 2) | Fill Color #ButtonColor# | StrokeWidth 0"][!UpdateMeter MeterButtonPrevious][!Redraw]
-LeftMouseUpAction=[!CommandMeasure MeasureTitle "Previous"]
+LeftMouseUpAction=[!CommandMeasure MeasurePlayer "Previous"]
 
 [MeterButtonPreviousIcon]
 Meter=String
@@ -209,7 +209,7 @@ StringAlign=CenterCenter
 Text=9
 AntiAlias=1
 DynamicVariables=1
-LeftMouseUpAction=[!CommandMeasure MeasureTitle "Previous"]
+LeftMouseUpAction=[!CommandMeasure MeasurePlayer "Previous"]
 
 [MeterButtonPlayPause]
 Meter=Shape
@@ -220,7 +220,7 @@ Shape=Ellipse (#ButtonSize# / 2),(#ButtonSize# / 2),(#ButtonSize# / 2) | Fill Co
 DynamicVariables=1
 MouseOverAction=[!SetOption MeterButtonPlayPause Shape "Ellipse (#ButtonSize# / 2),(#ButtonSize# / 2),(#ButtonSize# / 2) | Fill Color #AccentHoverColor# | StrokeWidth 0"][!UpdateMeter MeterButtonPlayPause][!Redraw]
 MouseLeaveAction=[!SetOption MeterButtonPlayPause Shape "Ellipse (#ButtonSize# / 2),(#ButtonSize# / 2),(#ButtonSize# / 2) | Fill Color #AccentColor# | StrokeWidth 0"][!UpdateMeter MeterButtonPlayPause][!Redraw]
-LeftMouseUpAction=[!CommandMeasure MeasureTitle "PlayPause"]
+LeftMouseUpAction=[!CommandMeasure MeasurePlayer "PlayPause"]
 
 [MeterButtonPlayIcon]
 Meter=String
@@ -235,7 +235,7 @@ Text=4
 AntiAlias=1
 DynamicVariables=1
 Hidden=([MeasureStateRaw:] = 1)
-LeftMouseUpAction=[!CommandMeasure MeasureTitle "PlayPause"]
+LeftMouseUpAction=[!CommandMeasure MeasurePlayer "PlayPause"]
 
 [MeterButtonPauseIcon]
 Meter=String
@@ -250,7 +250,7 @@ Text=<
 AntiAlias=1
 DynamicVariables=1
 Hidden=([MeasureStateRaw:] <> 1)
-LeftMouseUpAction=[!CommandMeasure MeasureTitle "PlayPause"]
+LeftMouseUpAction=[!CommandMeasure MeasurePlayer "PlayPause"]
 
 [MeterButtonNext]
 Meter=Shape
@@ -261,7 +261,7 @@ Shape=Ellipse (#ButtonSize# / 2),(#ButtonSize# / 2),(#ButtonSize# / 2) | Fill Co
 DynamicVariables=1
 MouseOverAction=[!SetOption MeterButtonNext Shape "Ellipse (#ButtonSize# / 2),(#ButtonSize# / 2),(#ButtonSize# / 2) | Fill Color #ButtonHoverColor# | StrokeWidth 0"][!UpdateMeter MeterButtonNext][!Redraw]
 MouseLeaveAction=[!SetOption MeterButtonNext Shape "Ellipse (#ButtonSize# / 2),(#ButtonSize# / 2),(#ButtonSize# / 2) | Fill Color #ButtonColor# | StrokeWidth 0"][!UpdateMeter MeterButtonNext][!Redraw]
-LeftMouseUpAction=[!CommandMeasure MeasureTitle "Next"]
+LeftMouseUpAction=[!CommandMeasure MeasurePlayer "Next"]
 
 [MeterButtonNextIcon]
 Meter=String
@@ -275,7 +275,7 @@ StringAlign=CenterCenter
 Text=:
 AntiAlias=1
 DynamicVariables=1
-LeftMouseUpAction=[!CommandMeasure MeasureTitle "Next"]
+LeftMouseUpAction=[!CommandMeasure MeasurePlayer "Next"]
 
 ;===============================================
 ; Window anchor

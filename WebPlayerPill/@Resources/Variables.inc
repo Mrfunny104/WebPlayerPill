@@ -4,7 +4,7 @@
 ; Scroll mouse wheel over widget to resize
 ;===============================================
 
-Scale=1.05
+Scale=0.95
 ScaleMin=0.45
 ScaleMax=2.5
 ScaleStep=0.05
